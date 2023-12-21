@@ -1,0 +1,2 @@
+- %referraldomains_ip% - Displays the player's referral domain.
+- %referraldomains_referralcount% - Shows the number of successful referrals by the player.
